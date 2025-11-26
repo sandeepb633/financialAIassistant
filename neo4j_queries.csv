@@ -1,0 +1,22 @@
+id,parentId,name,query,isFolder
+root,ROOT,Financial GraphRAG,,true
+basic,root,Basic Queries,,true
+basic-1,basic,Get All Companies,"MATCH (c:Company) RETURN c.symbol, c.name, c.sector, c.market_cap, c.price ORDER BY c.market_cap DESC LIMIT 20",false
+basic-2,basic,Count Nodes,"MATCH (n) RETURN labels(n) as NodeType, count(n) as Count ORDER BY Count DESC",false
+basic-3,basic,Database Statistics,"MATCH (n) OPTIONAL MATCH (n)-[r]->() RETURN count(DISTINCT n) as TotalNodes, count(DISTINCT r) as TotalRelationships",false
+company,root,Company Analysis,,true
+company-1,company,Profile - AAPL,"MATCH (c:Company {symbol: 'AAPL'}) RETURN c.symbol, c.name, c.sector, c.price, c.price_change_pct",false
+company-2,company,Top Gainers,"MATCH (c:Company) WHERE c.price_change_pct > 0 RETURN c.symbol, c.name, c.price, c.price_change_pct ORDER BY c.price_change_pct DESC LIMIT 10",false
+company-3,company,Top Losers,"MATCH (c:Company) WHERE c.price_change_pct < 0 RETURN c.symbol, c.name, c.price, c.price_change_pct ORDER BY c.price_change_pct ASC LIMIT 10",false
+news,root,News & Sentiment,,true
+news-1,news,Latest News - AAPL,"MATCH (c:Company {symbol: 'AAPL'})<-[:MENTIONS]-(n:News) RETURN n.headline, n.source, n.published_at, n.sentiment_label ORDER BY n.published_at DESC LIMIT 10",false
+news-2,news,Positive News by Company,"MATCH (c:Company)<-[:MENTIONS]-(n:News) WHERE n.sentiment_label = 'positive' RETURN c.symbol, count(n) as Count ORDER BY Count DESC LIMIT 10",false
+news-3,news,Negative News by Company,"MATCH (c:Company)<-[:MENTIONS]-(n:News) WHERE n.sentiment_label = 'negative' RETURN c.symbol, count(n) as Count ORDER BY Count DESC LIMIT 10",false
+news-4,news,Most Mentioned Companies,"MATCH (c:Company)<-[:MENTIONS]-(n:News) RETURN c.symbol, c.name, count(n) as NewsCount ORDER BY NewsCount DESC LIMIT 10",false
+events,root,Events,,true
+events-1,events,All Events for AAPL,"MATCH (c:Company {symbol: 'AAPL'})<-[:IMPACTS]-(e:Event) RETURN e.type, e.description, e.timestamp ORDER BY e.timestamp DESC LIMIT 10",false
+events-2,events,Events by Type,"MATCH (e:Event) RETURN e.type, count(e) as Count ORDER BY Count DESC",false
+events-3,events,Companies with Most Events,"MATCH (c:Company)<-[:IMPACTS]-(e:Event) RETURN c.symbol, count(e) as EventCount ORDER BY EventCount DESC LIMIT 10",false
+analytics,root,Analytics,,true
+analytics-1,analytics,Market Overview,"MATCH (c:Company) OPTIONAL MATCH (c)<-[:MENTIONS]-(n:News) RETURN c.symbol, c.price, c.price_change_pct, count(n) as NewsCount ORDER BY c.market_cap DESC LIMIT 15",false
+analytics-2,analytics,Sentiment Correlation,"MATCH (c:Company)<-[:MENTIONS]-(n:News) WHERE c.price_change_pct IS NOT NULL AND n.sentiment_score IS NOT NULL WITH c, avg(n.sentiment_score) as avgSent RETURN c.symbol, c.price_change_pct, round(avgSent, 3) as AvgSentiment ORDER BY avgSent DESC LIMIT 20",false

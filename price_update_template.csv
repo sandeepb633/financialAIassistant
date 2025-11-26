@@ -1,0 +1,51 @@
+symbol,name,sector,price,previous_close,price_change,price_change_pct,volume,market_cap,pe_ratio
+AAPL,Apple Inc.,Technology,175.50,174.20,1.30,0.75,55000000,2750000000000,28.5
+MSFT,Microsoft Corporation,Technology,380.25,378.90,1.35,0.36,28000000,2820000000000,35.2
+GOOGL,Alphabet Inc.,Technology,140.80,139.50,1.30,0.93,22000000,1760000000000,26.8
+AMZN,Amazon.com Inc.,Consumer Cyclical,145.30,144.00,1.30,0.90,48000000,1500000000000,75.4
+NVDA,NVIDIA Corporation,Technology,495.20,490.00,5.20,1.06,42000000,1220000000000,68.9
+META,Meta Platforms Inc.,Technology,350.75,348.20,2.55,0.73,18000000,900000000000,29.5
+TSLA,Tesla Inc.,Automotive,245.60,242.50,3.10,1.28,120000000,780000000000,78.2
+AVGO,Broadcom Inc.,Technology,885.40,880.00,5.40,0.61,2500000,380000000000,32.1
+ORCL,Oracle Corporation,Technology,108.90,107.50,1.40,1.30,8500000,305000000000,28.7
+CSCO,Cisco Systems Inc.,Technology,52.30,51.80,0.50,0.97,18000000,215000000000,18.4
+BRK-B,Berkshire Hathaway Inc.,Financial Services,365.80,364.20,1.60,0.44,3200000,800000000000,
+JPM,JPMorgan Chase & Co.,Financial Services,158.40,157.20,1.20,0.76,12000000,455000000000,11.2
+V,Visa Inc.,Financial Services,255.70,254.30,1.40,0.55,7500000,520000000000,32.5
+MA,Mastercard Inc.,Financial Services,420.60,418.90,1.70,0.41,3500000,395000000000,35.8
+BAC,Bank of America Corp.,Financial Services,32.85,32.60,0.25,0.77,45000000,260000000000,10.5
+WFC,Wells Fargo & Company,Financial Services,48.90,48.50,0.40,0.82,18000000,175000000000,11.8
+GS,Goldman Sachs Group Inc.,Financial Services,385.20,383.40,1.80,0.47,2200000,130000000000,13.2
+MS,Morgan Stanley,Financial Services,88.75,88.10,0.65,0.74,8500000,145000000000,14.5
+AXP,American Express Company,Financial Services,185.30,184.00,1.30,0.71,3200000,135000000000,18.9
+C,Citigroup Inc.,Financial Services,52.40,51.90,0.50,0.96,18000000,100000000000,9.8
+UNH,UnitedHealth Group Inc.,Healthcare,520.80,518.20,2.60,0.50,3800000,485000000000,24.6
+JNJ,Johnson & Johnson,Healthcare,158.90,158.10,0.80,0.51,7200000,385000000000,22.3
+LLY,Eli Lilly and Company,Healthcare,565.40,562.00,3.40,0.60,3500000,535000000000,68.5
+PFE,Pfizer Inc.,Healthcare,29.85,29.60,0.25,0.84,38000000,168000000000,15.2
+ABBV,AbbVie Inc.,Healthcare,158.70,157.90,0.80,0.51,7800000,280000000000,35.4
+MRK,Merck & Co. Inc.,Healthcare,108.25,107.50,0.75,0.70,9500000,275000000000,28.9
+TMO,Thermo Fisher Scientific Inc.,Healthcare,545.60,543.20,2.40,0.44,1800000,210000000000,32.1
+ABT,Abbott Laboratories,Healthcare,102.40,101.80,0.60,0.59,5500000,178000000000,28.5
+CVS,CVS Health Corporation,Healthcare,75.30,74.80,0.50,0.67,8200000,95000000000,12.4
+DHR,Danaher Corporation,Healthcare,245.80,244.50,1.30,0.53,2800000,180000000000,35.7
+WMT,Walmart Inc.,Consumer Defensive,162.50,161.80,0.70,0.43,8500000,440000000000,28.3
+HD,The Home Depot Inc.,Consumer Cyclical,335.90,334.20,1.70,0.51,4200000,340000000000,24.8
+PG,Procter & Gamble Co.,Consumer Defensive,152.30,151.60,0.70,0.46,7800000,360000000000,25.6
+COST,Costco Wholesale Corporation,Consumer Defensive,625.40,622.80,2.60,0.42,2500000,277000000000,42.5
+KO,The Coca-Cola Company,Consumer Defensive,59.80,59.50,0.30,0.50,15000000,258000000000,26.4
+PEP,PepsiCo Inc.,Consumer Defensive,172.60,171.90,0.70,0.41,4800000,238000000000,25.8
+MCD,McDonald's Corporation,Consumer Cyclical,285.40,284.20,1.20,0.42,3200000,210000000000,24.7
+NKE,Nike Inc.,Consumer Cyclical,105.80,105.20,0.60,0.57,8500000,165000000000,32.5
+SBUX,Starbucks Corporation,Consumer Cyclical,98.70,98.10,0.60,0.61,7200000,112000000000,28.9
+TGT,Target Corporation,Consumer Cyclical,142.30,141.50,0.80,0.57,4500000,65000000000,18.4
+XOM,Exxon Mobil Corporation,Energy,108.90,108.20,0.70,0.65,18000000,445000000000,11.2
+CVX,Chevron Corporation,Energy,155.60,154.80,0.80,0.52,8500000,298000000000,10.8
+BA,The Boeing Company,Industrials,215.40,213.80,1.60,0.75,8200000,132000000000,
+CAT,Caterpillar Inc.,Industrials,285.90,284.50,1.40,0.49,3800000,148000000000,16.8
+GE,General Electric Company,Industrials,128.50,127.80,0.70,0.55,5200000,140000000000,22.3
+UPS,United Parcel Service Inc.,Industrials,168.70,167.90,0.80,0.48,3500000,145000000000,18.9
+HON,Honeywell International Inc.,Industrials,198.60,197.80,0.80,0.40,2800000,132000000000,24.5
+RTX,Raytheon Technologies Corp.,Industrials,92.40,91.90,0.50,0.54,5200000,128000000000,28.7
+LMT,Lockheed Martin Corporation,Industrials,445.80,444.20,1.60,0.36,1200000,115000000000,17.2
+DE,Deere & Company,Industrials,395.60,394.00,1.60,0.41,1800000,112000000000,14.8

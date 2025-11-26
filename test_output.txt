@@ -1,0 +1,368 @@
+INFO:src.graph_db.neo4j_connector:Successfully connected to Neo4j
+INFO:src.llm_integration.llm_client:Initialized Anthropic client with model claude-3-haiku-20240307
+C:\Users\sande\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\torch\_utils.py:831: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+Device set to use cpu
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: sentiment_analysis
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: sentiment_analysis
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: sentiment_analysis
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: sentiment_analysis
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: market_overview
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: sentiment_analysis
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: sentiment_analysis
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: company_news
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: company_news
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: company_news
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: company_news
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: company_info
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: company_news
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: company_info
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: company_info
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: company_info
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: company_info
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: company_info
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: company_info
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: market_overview
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: market_overview
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: market_overview
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: market_overview
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: market_overview
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: market_overview
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: market_overview
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: sector_companies
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: sector_companies
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: sector_companies
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: sector_companies
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: sector_companies
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: sector_companies
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: trending_news
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: trending_news
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: market_overview
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: trending_news
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 429 Too Many Requests"
+INFO:anthropic._base_client:Retrying request to /v1/messages in 37.000000 seconds
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: trending_news
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: trending_news
+INFO:src.graph_db.neo4j_connector:Neo4j connection closed
+INFO:src.graph_db.neo4j_connector:Successfully connected to Neo4j
+INFO:src.llm_integration.llm_client:Initialized Anthropic client with model claude-3-haiku-20240307
+Device set to use cpu
+INFO:src.graphrag_engine.query_engine:Executing query: What is the market sentiment?
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:src.graphrag_engine.query_engine:LLM classified intent: sentiment_analysis
+ERROR:src.graphrag_engine.query_engine:Error executing query: {code: Neo.ClientError.Statement.SyntaxError} {message: Invalid input 'GROUP': expected ',', 'ORDER BY', 'CALL', 'CREATE', 'LOAD CSV', 'DELETE', 'DETACH', 'FINISH', 'FOREACH', 'INSERT', 'LIMIT', 'MATCH', 'MERGE', 'NODETACH', 'OFFSET', 'OPTIONAL', 'REMOVE', 'RETURN', 'SET', 'SKIP', 'UNION', 'UNWIND', 'USE', 'WITH' or <EOF> (line 6, column 13 (offset: 216))
+"            GROUP BY c.symbol, c.name, n.sentiment_label"
+             ^}
+ERROR:__main__:Live test failed: 'num_results'
+Traceback (most recent call last):
+  File "C:\Users\sande\Downloads\financial-graphrag\test_semantic_query.py", line 247, in test_live_query
+    print(f"Results Found: {result['num_results']}")
+                            ~~~~~~^^^^^^^^^^^^^^^
+KeyError: 'num_results'
+
+Starting Semantic Query Understanding Tests...
+
+================================================================================
+SEMANTIC QUERY UNDERSTANDING TEST
+================================================================================
+
+Initializing connections...
+✓ LLM Client initialized (anthropic)
+✓ Query Engine initialized (LLM-enhanced: True)
+
+
+================================================================================
+Testing: Sentiment Analysis (Expected: sentiment_analysis)
+================================================================================
+
+✓ Query: "What is the market sentiment?"
+  Intent: sentiment_analysis (CORRECT)
+  Concepts: ['sentiment', 'market']
+
+✓ Query: "How are investors feeling?"
+  Intent: sentiment_analysis (CORRECT)
+  Concepts: ['sentiment', 'investors']
+
+✓ Query: "What's the mood in the market?"
+  Intent: sentiment_analysis (CORRECT)
+  Concepts: ['sentiment']
+
+✓ Query: "What's the investor perception?"
+  Intent: sentiment_analysis (CORRECT)
+  Concepts: ['investor perception']
+
+✗ Query: "Show me the market outlook"
+  Intent: market_overview (EXPECTED: sentiment_analysis)
+  Concepts: ['market outlook']
+
+✓ Query: "What's the general tone of the market?"
+  Intent: sentiment_analysis (CORRECT)
+  Concepts: ['sentiment', 'market']
+
+✓ Query: "What are people's attitudes towards stocks?"
+  Intent: sentiment_analysis (CORRECT)
+  Concepts: ['stocks', 'sentiment']
+
+Category Accuracy: 6/7 (85.7%)
+
+================================================================================
+Testing: Company News (Expected: company_news)
+================================================================================
+
+✓ Query: "Latest news about Apple"
+  Intent: company_news (CORRECT)
+  Tickers: ['AAPL']
+  Companies: ['Apple']
+
+✓ Query: "Show me recent articles on Tesla"
+  Intent: company_news (CORRECT)
+  Tickers: ['TSLA']
+  Companies: ['Tesla']
+
+✓ Query: "What are the headlines for Microsoft?"
+  Intent: company_news (CORRECT)
+  Tickers: ['MSFT']
+  Companies: ['Microsoft']
+
+✓ Query: "Any updates on Amazon?"
+  Intent: company_news (CORRECT)
+  Tickers: ['AMZN']
+  Companies: ['Amazon']
+
+✗ Query: "Get me reports about Google"
+  Intent: company_info (EXPECTED: company_news)
+  Tickers: ['GOOG', 'GOOGL']
+  Companies: ['Alphabet', 'Google']
+
+✓ Query: "What's in the press about Meta?"
+  Intent: company_news (CORRECT)
+  Tickers: ['META']
+  Companies: ['Meta']
+
+Category Accuracy: 5/6 (83.3%)
+
+================================================================================
+Testing: Company Information (Expected: company_info)
+================================================================================
+
+✓ Query: "Tell me about Apple"
+  Intent: company_info (CORRECT)
+  Tickers: ['AAPL']
+  Companies: ['Apple']
+
+✓ Query: "What's the price of Tesla?"
+  Intent: company_info (CORRECT)
+  Tickers: ['TSLA']
+  Companies: ['Tesla']
+  Concepts: ['price']
+
+✓ Query: "Show me Microsoft's value"
+  Intent: company_info (CORRECT)
+  Tickers: ['MSFT']
+  Companies: ['Microsoft']
+  Concepts: ['value']
+
+✓ Query: "What is Amazon trading at?"
+  Intent: company_info (CORRECT)
+  Tickers: ['AMZN']
+  Companies: ['Amazon']
+  Concepts: ['trading price']
+
+✓ Query: "How much is Google worth?"
+  Intent: company_info (CORRECT)
+  Tickers: ['GOOG', 'GOOGL']
+  Companies: ['Alphabet', 'Google']
+  Concepts: ['market cap']
+
+✓ Query: "Give me fundamentals for Meta"
+  Intent: company_info (CORRECT)
+  Tickers: ['META']
+  Companies: ['Meta']
+  Concepts: ['fundamentals']
+
+Category Accuracy: 6/6 (100.0%)
+
+================================================================================
+Testing: Market Overview (Expected: market_overview)
+================================================================================
+
+✓ Query: "Market overview"
+  Intent: market_overview (CORRECT)
+
+✓ Query: "Give me a market summary"
+  Intent: market_overview (CORRECT)
+
+✓ Query: "Show me a market snapshot"
+  Intent: market_overview (CORRECT)
+
+✓ Query: "What's the market status?"
+  Intent: market_overview (CORRECT)
+  Concepts: ['market status']
+
+✓ Query: "Market breakdown"
+  Intent: market_overview (CORRECT)
+
+✓ Query: "Overall market analysis"
+  Intent: market_overview (CORRECT)
+
+✓ Query: "How are stocks performing?"
+  Intent: market_overview (CORRECT)
+  Concepts: ['stocks', 'performance']
+
+Category Accuracy: 7/7 (100.0%)
+
+================================================================================
+Testing: Sector Companies (Expected: sector_companies)
+================================================================================
+
+✓ Query: "Show me tech companies"
+  Intent: sector_companies (CORRECT)
+
+✓ Query: "Companies in the technology sector"
+  Intent: sector_companies (CORRECT)
+
+✓ Query: "What's in the healthcare industry?"
+  Intent: sector_companies (CORRECT)
+
+✓ Query: "List financial sector stocks"
+  Intent: sector_companies (CORRECT)
+
+✓ Query: "Tech vertical companies"
+  Intent: sector_companies (CORRECT)
+
+✓ Query: "Energy category stocks"
+  Intent: sector_companies (CORRECT)
+
+Category Accuracy: 6/6 (100.0%)
+
+================================================================================
+Testing: Trending News (Expected: trending_news)
+================================================================================
+
+✓ Query: "What's trending?"
+  Intent: trending_news (CORRECT)
+
+✓ Query: "Show me popular stocks"
+  Intent: trending_news (CORRECT)
+  Concepts: ['popular stocks']
+
+✗ Query: "What's hot in the market?"
+  Intent: market_overview (EXPECTED: trending_news)
+
+✓ Query: "Stocks in the spotlight"
+  Intent: trending_news (CORRECT)
+  Concepts: ['spotlight']
+
+✓ Query: "What's getting attention?"
+  Intent: trending_news (CORRECT)
+
+✓ Query: "Focus on buzz stocks"
+  Intent: trending_news (CORRECT)
+  Concepts: ['buzz stocks']
+
+Category Accuracy: 5/6 (83.3%)
+
+================================================================================
+FINAL RESULTS
+================================================================================
+
+Total Tests: 38
+Correct Classifications: 35
+Overall Accuracy: 92.1%
+Classification Method: LLM-Enhanced
+
+✓ EXCELLENT: Query understanding is working well!
+
+================================================================================
+LIVE QUERY TEST
+================================================================================
+
+================================================================================
+Query: What is the market sentiment?
+================================================================================
+
+Detected Intent: sentiment_analysis
+Entities: {'tickers': [], 'companies': [], 'sectors': [], 'concepts': ['sentiment', 'market'], 'people': [], 'locations': [], 'money': [], 'percentages': [], 'dates': []}
+
+✗ Error: 'num_results'
+
+================================================================================
+Tests Complete!
+================================================================================
